@@ -1,0 +1,14 @@
+Mods: {
+	GatherersDream: {
+		Configs: {
+			GatherersConfig: {
+				DisplayName: Gatherers Config
+
+				difficulty: {
+					Label: Difficulty
+					Tooltip: How much do you enjoy gathering?
+				}
+			}
+		}
+	}
+}

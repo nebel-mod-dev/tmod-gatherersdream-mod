@@ -1,0 +1,5 @@
+* Gatherers Dream
+This is a simple Terraria mod that makes some crafting recipes more expensive.
+This way players are encouraged to hoard more items and think more carefully
+about inventory space. The difficulty introduced by this mod is adjustable by
+the server owner.

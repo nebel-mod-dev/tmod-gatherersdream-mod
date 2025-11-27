@@ -1,0 +1,1 @@
+Modifies crafting recipes in such a way that more materials are required to craft them, encouraging the player to hoard more items and think about inventory space more.
